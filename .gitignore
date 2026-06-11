@@ -1,0 +1,6 @@
+# World Cup 2026 App
+# 纯前端项目，无需 node_modules 或构建产物
+
+.DS_Store
+Thumbs.db
+*.log
